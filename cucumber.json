@@ -1,0 +1,7 @@
+{
+  "default": {
+    "require": ["./steps/**/*.ts"],
+    "format": ["features/**/*.feature"],
+    "requireModule": ["ts-node/register"]
+  }
+}
