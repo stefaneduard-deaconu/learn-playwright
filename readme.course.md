@@ -79,3 +79,22 @@ WHEN the user enters a valid username and password
 THEN the user should be redirected to the dashboard
 ```
 
+## Introduction to Data Driven Development (DDD)
+
+Data-driven testing is a method that enhances flexibility and power in your test automation. Here are the key points:
+
+Flexibility and Efficiency: It allows you to use a single test script with different sets of data, reducing the need for
+multiple test scripts.
+Separation of Logic and Data: The test logic is separated from the data, making it easier to manage and update.
+Comprehensive Coverage: By using varied data inputs, it ensures that edge cases are tested, providing thorough coverage.
+Scalability: As your application grows, you can simply update the data files, and the same test logic will handle the
+new data.
+
+This approach is particularly useful in scenarios like form validation, user authentication, and e-commerce checkout
+processes, ensuring your application can handle a wide range of inputs effectively.
+
+To implement data-driven testing, follow these three steps:
+
+1. Prepare Your Test Data: Define all the inputs for your test in a format like JSON or CSV.
+2. Write a Generic Test Script: Create a flexible test script that can handle various inputs, acting like a Swiss Army knife for testing.
+3. Execute the Test with Different Datasets: Run the test using different data sets to ensure your application performs well across all scenarios.
